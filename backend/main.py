@@ -6,8 +6,6 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from routes.scraper_route import router as scraper_router
 
-import utils.transport
-import utils.session
 # Playwright requires subprocess support; force Proactor loop on Windows.
 if sys.platform.startswith("win"):
     asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
